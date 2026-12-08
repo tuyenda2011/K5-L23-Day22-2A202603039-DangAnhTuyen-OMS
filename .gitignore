@@ -12,4 +12,5 @@ data/raw/
 work/
 reports/
 *.zip
+/class-a-student/
 .DS_Store

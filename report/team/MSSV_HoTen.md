@@ -1,5 +1,14 @@
 # Báo cáo cá nhân Day 22 OMS
 
+## Danh sách thành viên
+
+| Họ và tên | Mã học viên |
+| --- | --- |
+| Nguyễn Cao Ngọc Đức | 2A202603178 |
+| Trần Thọ Lâm | 2A202603025 |
+| Đặng Anh Tuyền | 2A202603039 |
+| Lê Trung Tá | 2A202603213 |
+
 Sao chép mẫu này và đổi tên thành `<MSSV>_<HoTen>.md`. Viết họ tên không dấu, không có khoảng trắng. Có thể viết liền như `NguyenVanAn` hoặc ngăn từng phần bằng dấu gạch dưới như `Nguyen_Van_An`.
 
 ## Phần việc phụ trách
