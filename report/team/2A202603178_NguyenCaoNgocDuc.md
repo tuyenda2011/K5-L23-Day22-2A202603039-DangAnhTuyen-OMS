@@ -11,7 +11,7 @@ Mã học viên `2A202603178` · Lớp L2 · Người gán nhãn A · Ca A
 | OMS độc lập | `w11`, `w13`, `w15`, `w17` | 4 ảnh, 11 box |
 | Pose độc lập | `w13`, `w20` | 2 ảnh, 2 skeleton có đủ 17 ID mỗi bộ |
 
-Nhóm dùng ảnh Renault Zoe hàng ghế sau của ca A. Mã `w04` tương ứng `d22_wa04.jpg`. Em tách các task độc lập khỏi task chính để reviewer đối chiếu hai lượt. Phạm vi cá nhân theo [phân công của nhóm](PHAN_CONG.md).
+Nhóm dùng ảnh Renault Zoe hàng ghế sau của ca A. Mã `w04` tương ứng `d22_wa04.jpg`. Em tách các task độc lập khỏi task chính để reviewer đối chiếu hai lượt. Vai trò chung được ghi trong [phân công của nhóm](group_report.md#phân-công-và-lệnh-chạy-lại); phạm vi cá nhân được liệt kê trong bảng trên.
 
 ## Đóng góp và kiểm chéo
 
